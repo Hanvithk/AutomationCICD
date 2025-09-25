@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Loan Department">
+
+  <test thread-count="5" name="Selenium">
+    <classes>
+      <class name="newSeleniumProject.org.newSeleniumProject.Dropdown"/>
+    </classes>
+  </test> 
+
+  <test thread-count="5" name="Personal Loans">
+    <classes>
+      <class name="testNGTutorials.Day01">
+        <methods>
+          <include name="Demo"/>
+        </methods>
+      </class>
+      <class name="testNGTutorials.Day02"/>
+      <class name="testNGTutorials.Day04">
+      <methods>
+      <exclude name="Mobile.*">
+      </exclude>
+      </methods>
+      </class>
+    </classes>
+  </test>  
+
+  <test name="Car Loan">
+    <classes>
+      <class name="testNGTutorials.Day03">
+        <methods>
+          <exclude name="MobileLoginCarLoan"/>
+        </methods>
+      </class>
+    </classes>
+  </test>  
+
+</suite>
+
